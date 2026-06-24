@@ -1,0 +1,25 @@
+{
+  "call_col": "call",
+  "calls_tsv": "/research_jude/rgs01_jude/groups/greengrp/home/spoudel1/GreenLab_Projects/Doug/Collaboration/Analysis/Finalized_manuscript_code/scanvi_apply_gse155960_cd45pos_query_batch/csf_ms_calls.tsv",
+  "group_col": "auto",
+  "h5ad": "/research_jude/rgs01_jude/groups/greengrp/home/spoudel1/GreenLab_Projects/Doug/Collaboration/Analysis/Finalized_manuscript_code/scanvi_apply_gse155960_cd45pos_query_batch/csf_ms_query_scored.h5ad",
+  "lean_samples": [
+    "GSM4717158",
+    "GSM4717159",
+    "GSM4717160"
+  ],
+  "n_cells": 49436,
+  "n_samples": 6,
+  "obese_samples": [
+    "GSM4717161",
+    "GSM4717162",
+    "GSM4717163"
+  ],
+  "obesity_counts": {
+    "lean": 27281,
+    "obese": 22155
+  },
+  "outdir": "/research_jude/rgs01_jude/groups/greengrp/home/spoudel1/GreenLab_Projects/Doug/Collaboration/Analysis/Finalized_manuscript_code/gse155960_obesity_pnp_figures",
+  "prepared_h5ad": "/research_jude/rgs01_jude/groups/greengrp/home/spoudel1/GreenLab_Projects/Doug/Collaboration/Analysis/Finalized_manuscript_code/public_datasets/GSE155960/prepared_query_cd45pos/query_prepared_gene_symbols.h5ad",
+  "sample_col": "Sample"
+}

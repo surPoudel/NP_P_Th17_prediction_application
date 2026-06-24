@@ -1,0 +1,7 @@
+obesity_group	Sample_for_analysis	P_only	NP_only	ambiguous	total	P_fraction_all	P_fraction_called	NP_fraction_called	ambiguous_fraction	gsm_inferred	title	source_name_ch1	characteristics_ch1	characteristics_ch1_2
+lean	GSM4717158	514	12121	179	12814	0.04011237708756048	0.0406806489908983	0.9593193510091017	0.013969096300920868	GSM4717158	CD45 positive lean donor 1	human adipose cell	individual: donor 1	phenotype: lean
+lean	GSM4717159	653	7742	188	8583	0.07608062449027146	0.07778439547349612	0.9222156045265039	0.02190376325294186	GSM4717159	CD45 positive lean donor 2	human adipose cell	individual: donor 2	phenotype: lean
+lean	GSM4717160	624	5088	172	5884	0.10605030591434399	0.1092436974789916	0.8907563025210085	0.029231815091774305	GSM4717160	CD45 positive lean donor 3	human adipose cell	individual: donor 3	phenotype: lean
+obese	GSM4717161	260	6178	115	6553	0.03967648405310545	0.0403852127990059	0.9596147872009941	0.017549214100412026	GSM4717161	CD45 positive obese donor 1	human adipose cell	individual: donor 1	phenotype: obese
+obese	GSM4717162	128	6255	49	6432	0.01990049751243781	0.020053266489111703	0.9799467335108883	0.0076181592039800995	GSM4717162	CD45 positive obese donor 2	human adipose cell	individual: donor 2	phenotype: obese
+obese	GSM4717163	492	8506	172	9170	0.05365321701199564	0.054678817515003336	0.9453211824849966	0.01875681570338059	GSM4717163	CD45 positive obese donor 3	human adipose cell	individual: donor 3	phenotype: obese
