@@ -1,0 +1,16 @@
+anndata==0.10.8
+scanpy==1.10.3
+scvi-tools==1.1.6.post2
+numpy
+pandas
+scipy
+matplotlib
+seaborn
+jupyterlab
+ipykernel
+scikit-learn
+statsmodels
+adjustText
+gseapy
+upsetplot
+plotnine

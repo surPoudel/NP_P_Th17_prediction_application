@@ -1,0 +1,55 @@
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Local environments
+.env
+.venv/
+env/
+venv/
+*.Rproj.user/
+
+# Large single-cell data and model artifacts
+*.h5ad
+*.h5
+*.loom
+*.rds
+*.rds.gz
+*.mtx
+*.mtx.gz
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+*.pt
+*.ckpt
+*.pkl
+*.pickle
+*.npy
+*.npz
+
+# Pipeline-generated large folders
+public_datasets/
+scanvi_apply_*/
+scanvi_deploy_artifacts/
+scanvi_kfold_and_deploy*/
+scvi_pretrain_out/
+scvi_collab_model*/
+raw_adata*/
+clean_adata*/
+pp_adata/
+ref_adata/
+cache/
+
+# Generated outputs unless deliberately copied into results/
+*_query_model/
+*_figures/
+*_diagnosis/
+*_repair/
+
+# OS cruft
+.DS_Store
+Thumbs.db
+~$*

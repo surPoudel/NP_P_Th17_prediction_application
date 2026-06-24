@@ -1,0 +1,24 @@
+name: th17-pnp-scvi
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.9
+  - pip
+  - numpy
+  - pandas
+  - scipy
+  - matplotlib
+  - seaborn
+  - scanpy=1.10.3
+  - anndata=0.10.8
+  - jupyterlab
+  - ipykernel
+  - scikit-learn
+  - statsmodels
+  - adjusttext
+  - pip:
+      - scvi-tools==1.1.6.post2
+      - gseapy
+      - upsetplot
+      - plotnine
